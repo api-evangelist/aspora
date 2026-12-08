@@ -72,14 +72,43 @@ Aspora is a cross-border fintech serving the Non-Resident Indian (NRI) diaspora,
 
 Everything profiled for Aspora is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aspora/](https://apis.io/providers/aspora/)** — or go straight to one of the APIs or properties below.
 
+### APIs (2)
+
+- [Aspora API](https://apis.io/apis/aspora/aspora-api-2/) — Aspora does not publish a public developer API, SDK, or API documentation.
+- [Aspora API](https://apis.io/apis/aspora/aspora-api/) — Aspora API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DeleteV1AnnouncementsAnnouncementidxResponse](https://apis.io/schemas/aspora/aspora-delete-v1-announcements-announcementidx-response/)
+- [GetIdeasResponse](https://apis.io/schemas/aspora/aspora-get-ideas-response/)
+- [PostV1AnnouncementsAnnouncementidxRequest](https://apis.io/schemas/aspora/aspora-post-v1-announcements-announcementidx-request/)
+- [PostV1AnnouncementsRequest](https://apis.io/schemas/aspora/aspora-post-v1-announcements-request/)
+- [PostV1IdeasIdeaidxRequest](https://apis.io/schemas/aspora/aspora-post-v1-ideas-ideaidx-request/)
+- [PostV1IdeasRequest](https://apis.io/schemas/aspora/aspora-post-v1-ideas-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aspora Context](https://apis.io/jsonld/aspora/aspora-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Aspora API Rules](https://apis.io/rules/aspora/aspora-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Aspora Authentication](https://apis.io/security/aspora/aspora-authentication/)
 - [Aspora Domain Security](https://apis.io/security/aspora/aspora-domain-security/)
 
 ## Where to find this API
@@ -87,6 +116,8 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.aspora.com/)
+- [Documentation](https://developers.frill.co/)
+- [Getting started](https://developers.frill.co/api/quick-start)
 - [Support](https://www.aspora.com/help)
 - [Blog](https://www.aspora.com/blog)
 - [Terms of service](https://www.aspora.com/terms-of-use)
@@ -94,16 +125,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 9.7** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 8.9** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
 **Agent readiness 0.0** — human-only
 
@@ -128,8 +159,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.0** — Banking & Open Finance
+**Regulatory alignment 6.3** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aspora/](https://apis.io/providers/aspora/).
 
